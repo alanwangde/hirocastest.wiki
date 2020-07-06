@@ -1,5 +1,28 @@
 1. **查看系统进程**
 * ps -ef | grep mysql
+
+    ps 是进程查看命令;-e 除将内核进程以外所有进程的信息写到标准输出;-f 详细显示程序执行的路径;
+
+    grep命令是查找,全称是Global Regular Expression Print,它能使用正则表达式搜索文本,并把匹配的行打印出来;
+
+    中间的|是管道命令,是指ps与grep命令同时执行;
+
+    UID    //用户ID、但输出的是用户名
+
+    PID    //进程的ID
+
+    PPID   //父进程ID
+
+    C      //进程占用CPU的百分比
+
+    STIME  //进程启动到现在的时间
+
+    TTY    //该进程在那个终端上运行，若与终端无关，则显示? 若为pts/0等，则表示由网络连接主机进程
+
+    TIME   //该进程实际使用CPU运行的时间
+
+    CMD    //命令的名称和参数
+
 2. **关闭防火墙**
 * systemctl stop firewalld.service
 * systemctl disable firewalld.service 禁止防火墙开机启动
