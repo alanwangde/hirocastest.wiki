@@ -31,3 +31,7 @@
 * netstat -ntlp
 4. **删除**
 * rm -rf -r表示递归地处理文件,即处理该目录及其所有子目录下符合条件的文件;-f则是无提示强制删除;
+5. **修改域名**
+* /etc/hosts
+6. **配置网络**
+* /etc/sysconfig/network-scripts/ifcfg-ens33
