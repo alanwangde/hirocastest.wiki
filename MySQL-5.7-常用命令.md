@@ -6,4 +6,6 @@
 3. **查看连接**
 * show processlist;
 4. **事务隔离级别**
-* show variables like '%iso%';
+* show variables like '%tx_isolation%';
+5. **锁等待超时阈值**
+* show variables like '%innodb_lock_wait_timeout%';
