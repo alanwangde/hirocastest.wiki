@@ -9,3 +9,5 @@
 * show variables like '%tx_isolation%';
 5. **锁等待超时阈值**
 * show variables like '%innodb_lock_wait_timeout%';
+6. **MySQL 状态**
+* show status;
