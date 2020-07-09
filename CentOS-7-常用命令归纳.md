@@ -38,3 +38,17 @@
 7. **下载**
 * yum install wget 安装 wget;wget是Linux中的一个下载文件的工具;
 * wget http://download.redis.io/releases/redis-4.0.10.tar.gz 下载 redis;
+8. **修改相关文件的权限**
+* chown -R mysql:mysql /var/run/mariadb/
+
+    将/var/run/mariadb/目录下的所有文件与子目录的拥有者皆设为 mysql;群体的使用者 mysql;
+
+    只有系统管理员 root 才有这样的权限
+9. **控制文件如何被他人所调用**
+* chmod 755 tuning-primer.sh
+
+    chmod abc file 其中a,b,c各为一个数字,分别表示User、Group、及Other的权限;
+
+    r=4,w=2,x=1; r 表示可读取, w 表示可写入, x 表示可执行;
+
+    若要rwx属性则4+2+1=7;若要rw-属性则4+2=6;若要r-x属性则4+1=5;
