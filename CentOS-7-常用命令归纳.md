@@ -35,3 +35,6 @@
 * /etc/hosts
 6. **配置网络**
 * /etc/sysconfig/network-scripts/ifcfg-ens33
+7. **下载**
+* yum install wget 安装 wget;wget是Linux中的一个下载文件的工具;
+* wget http://download.redis.io/releases/redis-4.0.10.tar.gz 下载 redis;
