@@ -67,3 +67,5 @@
 * mv /etc/yum.repos.d/CentOS-Base.repo /etc/yum.repos.d/CentOS-Base.repo.backup 
 
     将文件 CentOS-Base.repo 更名为 CentOS-Base.repo.backup
+12. **管理套件**
+* rpm -hvi dejagnu-1.4.2-10.noarch.rpm 安装软件
