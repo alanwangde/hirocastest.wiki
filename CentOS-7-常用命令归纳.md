@@ -61,3 +61,9 @@
     2>&1 解释:将标准错误 2 重定向到标准输出 &1 ,标准输出 &1 再被重定向输入到 runoob.log 文件中;
 
     0 – stdin (standard input,标准输入);1 – stdout (standard output,标准输出);2 – stderr (standard error,标准错误输出);
+11. **前端软件包管理器**
+* yum install pam-devel 安装 pam-devel;
+12. **为文件或目录改名、或将文件或目录移入其它位置**
+* mv /etc/yum.repos.d/CentOS-Base.repo /etc/yum.repos.d/CentOS-Base.repo.backup 
+
+    将文件 CentOS-Base.repo 更名为 CentOS-Base.repo.backup
