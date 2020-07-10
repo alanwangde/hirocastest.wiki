@@ -69,3 +69,5 @@
     将文件 CentOS-Base.repo 更名为 CentOS-Base.repo.backup
 12. **管理套件**
 * rpm -hvi dejagnu-1.4.2-10.noarch.rpm 安装软件
+13. **修改文件或者目录的时间属性,包括存取时间和更改时间**
+* touch file 在当前目录下,创建一个空白文件file;如果文件不存在，则将创建一个新的空白文件;
