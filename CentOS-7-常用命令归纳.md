@@ -67,15 +67,15 @@
 * mv /etc/yum.repos.d/CentOS-Base.repo /etc/yum.repos.d/CentOS-Base.repo.backup 
 
     将文件 CentOS-Base.repo 更名为 CentOS-Base.repo.backup
-12. **管理套件**
+13. **管理套件**
 * rpm -hvi dejagnu-1.4.2-10.noarch.rpm 安装软件
-13. **修改文件或者目录的时间属性,包括存取时间和更改时间**
+14. **修改文件或者目录的时间属性,包括存取时间和更改时间**
 * touch file 在当前目录下,创建一个空白文件file;如果文件不存在,则将创建一个新的空白文件;
-14. **在线帮助命令**
+15. **在线帮助命令**
 * man df 查看df命令的使用语法，参数等;
 
     man是manual(操作说明)的简写;
-15. **连接文件并打印到标准输出设备上**
+16. **连接文件并打印到标准输出设备上**
 * cat -n textfile1 > textfile2 把 textfile1 的文档内容加上行号后输入 textfile2 这个文档里;
-16. **shell 指令 echo**
+17. **shell 指令 echo**
 * 与 PHP 的 echo 指令类似,都是用于字符串的输出;
