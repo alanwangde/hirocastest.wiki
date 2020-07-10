@@ -31,7 +31,7 @@
 * netstat -ntlp
 4. **删除**
 * rm -rf -r表示递归地处理文件,即处理该目录及其所有子目录下符合条件的文件;-f则是无提示强制删除;
-5. **修改域名**
+5. **设置域名解析**
 * /etc/hosts
 6. **配置网络**
 * /etc/sysconfig/network-scripts/ifcfg-ens33
@@ -52,3 +52,12 @@
     r=4,w=2,x=1; r 表示可读取, w 表示可写入, x 表示可执行;
 
     若要rwx属性则4+2+1=7;若要rw-属性则4+2=6;若要r-x属性则4+1=5;
+10. **启动 Spring Boot 项目**
+* nohup java -jar session-0.0.1-SNAPSHOT.jar --server.port=8080 &
+
+    nohup 表示不挂断程序运行,即当终端窗口关闭后,程序依然在后台运行;最后的 & 表示让程序在后台运行;
+* nohup /root/test.sh > runoob.log 2>&1 &
+
+    2>&1 解释:将标准错误 2 重定向到标准输出 &1 ,标准输出 &1 再被重定向输入到 runoob.log 文件中;
+
+    0 – stdin (standard input,标准输入);1 – stdout (standard output,标准输出);2 – stderr (standard error,标准错误输出);
