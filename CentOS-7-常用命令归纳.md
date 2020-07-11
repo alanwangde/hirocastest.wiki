@@ -63,6 +63,9 @@
     0 – stdin (standard input,标准输入);1 – stdout (standard output,标准输出);2 – stderr (standard error,标准错误输出);
 11. **前端软件包管理器**
 * yum install haproxy 安装 haproxy;
+* yum install rsyslog -y
+
+    -y当安装过程提示选择全部为"yes";
 12. **为文件或目录改名、或将文件或目录移入其它位置**
 * mv /etc/yum.repos.d/CentOS-Base.repo /etc/yum.repos.d/CentOS-Base.repo.backup 
 
