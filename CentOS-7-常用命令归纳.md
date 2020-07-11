@@ -31,22 +31,24 @@
 * server iptables stop
 4. **已使用网络端口**
 * netstat -ntlp
-5. **删除**
+5. **显示或设置网络设备**
+* ip addr show 显示网卡IP信息;
+6. **删除**
 * rm -rf -r表示递归地处理文件,即处理该目录及其所有子目录下符合条件的文件;-f则是无提示强制删除;
-6. **设置域名解析**
+7. **设置域名解析**
 * /etc/hosts
-7. **配置网络**
+8. **配置网络**
 * /etc/sysconfig/network-scripts/ifcfg-ens33
-8. **下载**
+9. **下载**
 * yum install wget 安装 wget;wget是Linux中的一个下载文件的工具;
 * wget http://download.redis.io/releases/redis-4.0.10.tar.gz 下载 redis;
-9. **修改相关文件的权限**
+10. **修改相关文件的权限**
 * chown -R mysql:mysql /var/run/mariadb/
 
     将/var/run/mariadb/目录下的所有文件与子目录的拥有者皆设为 mysql;群体的使用者 mysql;
 
     只有系统管理员 root 才有这样的权限
-10. **赋予文件可执行权限**
+11. **赋予文件可执行权限**
 * chmod 755 tuning-primer.sh
 
     chmod abc file 其中a,b,c各为一个数字,分别表示User、Group、及Other的权限;
@@ -54,7 +56,7 @@
     r=4,w=2,x=1; r 表示可读取, w 表示可写入, x 表示可执行;
 
     若要rwx属性则4+2+1=7;若要rw-属性则4+2=6;若要r-x属性则4+1=5;
-11. **启动 Spring Boot 项目**
+12. **启动 Spring Boot 项目**
 * nohup java -jar session-0.0.1-SNAPSHOT.jar --server.port=8080 &
 
     nohup 表示不挂断程序运行,即当终端窗口关闭后,程序依然在后台运行;最后的 & 表示让程序在后台运行;
@@ -63,29 +65,29 @@
     2>&1 解释:将标准错误 2 重定向到标准输出 &1 ,标准输出 &1 再被重定向输入到 runoob.log 文件中;
 
     0 – stdin (standard input,标准输入);1 – stdout (standard output,标准输出);2 – stderr (standard error,标准错误输出);
-12. **前端软件包管理器**
+13. **前端软件包管理器**
 * yum install haproxy 安装 haproxy;
 * yum install rsyslog -y
 
     -y当安装过程提示选择全部为"yes";
-13. **为文件或目录改名、或将文件或目录移入其它位置**
+14. **为文件或目录改名、或将文件或目录移入其它位置**
 * mv /etc/yum.repos.d/CentOS-Base.repo /etc/yum.repos.d/CentOS-Base.repo.backup 
 
     将文件 CentOS-Base.repo 更名为 CentOS-Base.repo.backup
-14. **管理套件**
+15. **管理套件**
 * rpm -hvi dejagnu-1.4.2-10.noarch.rpm 安装软件
-15. **修改文件或者目录的时间属性,包括存取时间和更改时间**
+16. **修改文件或者目录的时间属性,包括存取时间和更改时间**
 * touch file 在当前目录下,创建一个空白文件file;如果文件不存在,则将创建一个新的空白文件;
-16. **在线帮助命令**
+17. **在线帮助命令**
 * man df 查看df命令的使用语法，参数等;
 
     man是manual(操作说明)的简写;
-17. **连接文件并打印到标准输出设备上**
+18. **连接文件并打印到标准输出设备上**
 * cat /etc/hosts
 * cat -n textfile1 > textfile2 把 textfile1 的文档内容加上行号后输入 textfile2 这个文档里;
-18. **shell 指令 echo**
+19. **shell 指令 echo**
 * 与 PHP 的 echo 指令类似,都是用于字符串的输出;
-19. **修改文件描述符65535以达到tcp的最大连接数**
+20. **修改文件描述符65535以达到tcp的最大连接数**
 * #vim /etc/security/limits.conf
 * \* soft nofile 65535
 * \* hard nofile 65535
