@@ -76,6 +76,7 @@
 
     man是manual(操作说明)的简写;
 16. **连接文件并打印到标准输出设备上**
+* cat /etc/hosts
 * cat -n textfile1 > textfile2 把 textfile1 的文档内容加上行号后输入 textfile2 这个文档里;
 17. **shell 指令 echo**
 * 与 PHP 的 echo 指令类似,都是用于字符串的输出;
