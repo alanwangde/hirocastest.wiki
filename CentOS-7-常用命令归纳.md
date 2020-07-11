@@ -44,7 +44,7 @@
     将/var/run/mariadb/目录下的所有文件与子目录的拥有者皆设为 mysql;群体的使用者 mysql;
 
     只有系统管理员 root 才有这样的权限
-9. **控制文件如何被他人所调用**
+9. **赋予文件可执行权限**
 * chmod 755 tuning-primer.sh
 
     chmod abc file 其中a,b,c各为一个数字,分别表示User、Group、及Other的权限;
