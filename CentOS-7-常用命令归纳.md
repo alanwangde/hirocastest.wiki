@@ -97,3 +97,5 @@
 * net.ipv4.ip_local_port_range = 1025 65000
 * net.ipv4.tcp_tw_reuse = 1
 * #修改完毕后,通过reboot重启服务器使之生效
+21. **建立、还原备份文件**
+* tar -xzvf oneproxy-rhel6-linux64-v5.8-ga.tar.gz 解压文件
