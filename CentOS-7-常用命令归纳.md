@@ -83,3 +83,12 @@
 * cat -n textfile1 > textfile2 把 textfile1 的文档内容加上行号后输入 textfile2 这个文档里;
 17. **shell 指令 echo**
 * 与 PHP 的 echo 指令类似,都是用于字符串的输出;
+18. **修改文件描述符65535以达到tcp的最大连接数**
+* #vim /etc/security/limits.conf
+* \* soft nofile 65535
+* \* hard nofile 65535
+* #vim /etc/sysctl.conf
+* fs.file-max=655350
+* net.ipv4.ip_local_port_range = 1025 65000
+* net.ipv4.tcp_tw_reuse = 1
+* #修改完毕后,通过reboot重启服务器使之生效
