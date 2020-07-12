@@ -104,3 +104,9 @@
     -C 目的目录,切换到指定的目录
 22. **列出目前工作目录所含之文件及子目录**
 * ls -AF 列出目前工作目录下所有文件及目录;目录于名称后加"/",可执行档于名称后加"*";
+23. **修改环境变量**
+* #vim /root/.bash_profile
+* PATH=/usr/local/mysql/bin:$PATH:$HOME/bin:/usr/local/bin
+* #source /root/.bash_profile
+* #which mysql
+* /usr/local/mysql/bin/mysql
