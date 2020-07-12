@@ -116,3 +116,5 @@
 25. **安装服务**
 * vim /etc/services
 * Galera_Cluster_check 13306/tcp # Galera_Cluster_check
+26. **建立链接**
+* ln -s log2013.log link2013 给文件创建软链接,为log2013.log文件创建软链接link2013;
