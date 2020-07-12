@@ -113,3 +113,6 @@
 * #source /root/.bash_profile
 * #which mysql
 * /usr/local/mysql/bin/mysql
+25. **安装服务**
+* vim /etc/services
+* Galera_Cluster_check 13306/tcp # Galera_Cluster_check
