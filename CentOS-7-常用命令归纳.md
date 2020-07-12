@@ -29,6 +29,9 @@
 * awk -F 
 
     -F相当于内置变量FS,指定分割字符;
+* ip link | grep -E '^[0-9]' | awk -F: '{print $2}'
+
+    -F使用":"分割
 4. **关闭防火墙**
 * systemctl stop firewalld.service
 * systemctl disable firewalld.service 禁止防火墙开机启动
