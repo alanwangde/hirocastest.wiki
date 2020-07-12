@@ -125,3 +125,5 @@
 * cp –r test/ newtest 将当前目录"test/"下的所有文件复制到新目录"newtest"下;
 
     -r若给出的源文件是一个目录文件,此时将复制该目录下所有的子目录和文件;
+28. **安全的远程文件拷贝**
+* scp local_file remote_ip:remote_folder
