@@ -118,3 +118,10 @@
 * Galera_Cluster_check 13306/tcp # Galera_Cluster_check
 26. **建立链接**
 * ln -s log2013.log link2013 给文件创建软链接,为log2013.log文件创建软链接link2013;
+27. **复制文件或目录**
+* cp -a * /usr/bin
+
+    -a在复制目录时使用,它保留链接、文件属性,并复制目录下的所有内容;
+* cp –r test/ newtest 将当前目录"test/"下的所有文件复制到新目录"newtest"下;
+
+    -r若给出的源文件是一个目录文件,此时将复制该目录下所有的子目录和文件;
