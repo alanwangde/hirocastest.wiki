@@ -99,3 +99,6 @@
 * #修改完毕后,通过reboot重启服务器使之生效
 21. **建立、还原备份文件**
 * tar -xzvf oneproxy-rhel6-linux64-v5.8-ga.tar.gz 解压文件
+* tar zxvf mariadb-galera-10.0.22-linux-x86_64.tar.gz -C /usr/local/
+
+    -C 目的目录,切换到指定的目录
