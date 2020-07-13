@@ -142,3 +142,5 @@
 31. **安全的远程文件拷贝**
 * scp local_file remote_ip:remote_folder
 * scp /usr/local/lepus/client/mysql/lepus_slowquery.sh root@192.168.111.78:/usr/local/sbin
+32. **结束进程**
+* kill -9 123456 彻底杀死进程;
