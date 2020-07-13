@@ -112,20 +112,22 @@
 * tar zxvf mariadb-galera-10.0.22-linux-x86_64.tar.gz -C /usr/local/
 
     -C 目的目录,切换到指定的目录
-24. **列出目前工作目录所含之文件及子目录**
+24. **解压缩zip文件**
+* unzip MySQLdb-python.zip
+25. **列出目前工作目录所含之文件及子目录**
 * ls -AF 列出目前工作目录下所有文件及目录;目录于名称后加"/",可执行档于名称后加"*";
-25. **修改环境变量**
+26. **修改环境变量**
 * #vim /root/.bash_profile
 * PATH=/usr/local/mysql/bin:$PATH:$HOME/bin:/usr/local/bin
 * #source /root/.bash_profile
 * #which mysql
 * /usr/local/mysql/bin/mysql
-26. **安装服务**
+27. **安装服务**
 * vim /etc/services
 * Galera_Cluster_check 13306/tcp # Galera_Cluster_check
-27. **建立链接**
+28. **建立链接**
 * ln -s log2013.log link2013 给文件创建软链接,为log2013.log文件创建软链接link2013;
-28. **复制文件或目录**
+29. **复制文件或目录**
 * cp -a * /usr/bin
 
     -a在复制目录时使用,它保留链接、文件属性,并复制目录下的所有内容;
@@ -135,6 +137,6 @@
 * cp -rf php/* /var/www/html/htdocs/
 
     -f覆盖已经存在的目标文件而不给出提示;
-29. **安全的远程文件拷贝**
+30. **安全的远程文件拷贝**
 * scp local_file remote_ip:remote_folder
 * scp /usr/local/lepus/client/mysql/lepus_slowquery.sh root@192.168.111.78:/usr/local/sbin
