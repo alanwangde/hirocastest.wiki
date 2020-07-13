@@ -132,5 +132,9 @@
 * cp –r test/ newtest 将当前目录"test/"下的所有文件复制到新目录"newtest"下;
 
     -r若给出的源文件是一个目录文件,此时将复制该目录下所有的子目录和文件;
+* cp -rf php/* /var/www/html/htdocs/
+
+    -f覆盖已经存在的目标文件而不给出提示;
 29. **安全的远程文件拷贝**
 * scp local_file remote_ip:remote_folder
+* scp /usr/local/lepus/client/mysql/lepus_slowquery.sh root@192.168.111.78:/usr/local/sbin
