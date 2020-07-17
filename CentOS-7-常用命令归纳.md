@@ -89,6 +89,14 @@
     将文件 CentOS-Base.repo 更名为 CentOS-Base.repo.backup
 18. **管理套件**
 * rpm -hvi dejagnu-1.4.2-10.noarch.rpm 安装软件
+* rpm -ivh --nodeps rabbitmq-server-3.7.4-1.el7.noarch.rpm
+
+    -i 显示套件的相关信息;-v 显示指令执行过程;-h 套件安装时列出标记;
+
+    --nodeps 不验证套件档的相互关联性;
+* rpm -e rabbitmq-server-3.7.4-1.el7.noarch
+
+    -e 删除指定的套件;
 19. **修改文件或者目录的时间属性,包括存取时间和更改时间**
 * touch file 在当前目录下,创建一个空白文件file;如果文件不存在,则将创建一个新的空白文件;
 20. **在线帮助命令**
