@@ -52,6 +52,6 @@
 * #设置 sang 用户的角色为管理员
 * rabbitmqctl set_user_tags sang administrator
 * #配置 sang 用户可以远程登录
-* rabbitmqctl set_permissions -p / sang ".*"".*"".*"
+* rabbitmqctl set_permissions -p / sang ".\*"".\*"".\*"
 6. **远程登录**
 * http://192.168.136.141:15672/
