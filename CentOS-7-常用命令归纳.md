@@ -87,6 +87,11 @@
 * mv /etc/yum.repos.d/CentOS-Base.repo /etc/yum.repos.d/CentOS-Base.repo.backup 
 
     将文件 CentOS-Base.repo 更名为 CentOS-Base.repo.backup
+* mv mongodb-linux-x86_64-4.0.0 mongodb 修改文件夹名称
+
+    mv 目录名 目录名
+
+    目标目录已存在,将源目录移动到目标目录;目标目录不存在则改名
 18. **管理套件**
 * rpm -hvi dejagnu-1.4.2-10.noarch.rpm 安装软件
 * rpm -ivh --nodeps rabbitmq-server-3.7.4-1.el7.noarch.rpm
