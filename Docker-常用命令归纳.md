@@ -18,10 +18,12 @@
 6. **编译生成Docker镜像**
 * docker build -t test/central-server:1.0.1 --rm=true .
 * docker build -t testnginx:0.0.1 .
-6. **查看日志**
+7. **运行镜像**
+* docker run -d -p 8080:8080 --name testWeb test/central-server:1.0.1
+8. **查看日志**
 * docker logs -f nginx
-7. **CentOS 7 安装Docker Compose**
+9. **CentOS 7 安装Docker Compose**
 * yum install -y epel-release
 * yum install docker-compose
-8. **在后台运行Docker容器组，将容器依次启动**
+10. **在后台运行Docker容器组，将容器依次启动**
 * docker-compose up -d
