@@ -15,6 +15,9 @@
 * docker stop 4e37ba59efc1 #通过CONTAINER ID停止容器
 * docker stop $(docker ps -a -q) #停止所有容器 
 * docker rm $(docker ps -a -q) #删除所有容器
+6. **编译生成Docker镜像**
+* docker build -t test/central-server:1.0.1 --rm=true .
+* docker build -t testnginx:0.0.1 .
 6. **查看日志**
 * docker logs -f nginx
 7. **CentOS 7 安装Docker Compose**
