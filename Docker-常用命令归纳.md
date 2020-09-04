@@ -5,6 +5,20 @@
 3. **查看安装是否成功**
 * docker info #查看Docker的情况
 * docker --version #查看Docker的版本
-4. **CentOS 7 安装Docker Compose**
+4. **镜像**
+* docker images #列出本机已有的镜像
+* docker rmi ef663d0f1495 #通过IMAGE ID删除镜像
+5. **容器**
+* docker ps #查看所有正在运行容器
+* docker ps -a #查看所有容器
+* docker ps -a -q #查看所有容器ID
+* docker stop 4e37ba59efc1 #通过CONTAINER ID停止容器
+* docker stop $(docker ps -a -q) #停止所有容器 
+* docker rm $(docker ps -a -q) #删除所有容器
+6. **查看日志**
+* docker logs -f nginx
+7. **CentOS 7 安装Docker Compose**
 * yum install -y epel-release
 * yum install docker-compose
+8. **在后台运行Docker容器组，将容器依次启动**
+* docker-compose up -d
