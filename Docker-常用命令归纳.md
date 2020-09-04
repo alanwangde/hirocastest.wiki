@@ -22,7 +22,7 @@
 * docker run -d -p 8080:8080 --name testWeb test/central-server:1.0.1
 8. **查看日志**
 * docker logs -f test_nginx001_1
-* docker logs -f -t --since="2020-05-31" --tail=10 edu_web_1
+* docker logs -f -t --since="2020-08-31" --tail=10 test_nginx001_1 #输出stdout日志
 9. **运维**
 * sudo docker save -o central-server.tar test/central-server:1.0.1 #导出镜像
 * docker load -i central-server.tar #导入镜像
