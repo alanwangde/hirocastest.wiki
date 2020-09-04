@@ -22,6 +22,9 @@
 * docker run -d -p 8080:8080 --name testWeb test/central-server:1.0.1
 8. **查看日志**
 * docker logs -f test_nginx001_1
+9. **运维**
+* sudo docker save -o central-server.tar test/central-server:1.0.1 #导出镜像
+* docker load -i central-server.tar #导入镜像
 9. **CentOS 7 安装Docker Compose**
 * yum install -y epel-release
 * yum install docker-compose
