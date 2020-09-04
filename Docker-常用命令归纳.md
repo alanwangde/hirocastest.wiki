@@ -28,8 +28,8 @@
 * docker load -i central-server.tar #导入镜像
 * docker top test_mysqldb_1 #查看容器test_mysqldb_1的进程信息
 * for i in \` docker ps | grep Up | awk '{print $1}' \`; do echo \ && docker top $i; done #查看所有运行容器的进程信息
-9. **CentOS 7 安装Docker Compose**
+10. **CentOS 7 安装Docker Compose**
 * yum install -y epel-release
 * yum install docker-compose
-10. **在后台运行Docker容器组，将容器依次启动**
+11. **在后台运行Docker容器组，将容器依次启动**
 * docker-compose up -d
