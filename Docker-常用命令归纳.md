@@ -34,7 +34,7 @@
 11. **在后台运行Docker容器组，将容器依次启动**
 * docker-compose up -d
 12. **Docker容器启动Jenkins**
-* docker run -d -u root \
+* docker run -d -u root \\
     -p 8080:8080 \
     -v /var/run/docker.sock:/var/run/docker.sock \
     -v $(which docker):/bin/docker \
