@@ -40,3 +40,8 @@
     -v $(which docker):/bin/docker \\\
     -v /var/jenkins_home:/var/jenkins_home \\\
     jenkins
+* sestatus #查看selinux状态
+
+    setenforce 0 #临时关闭
+
+    永久关闭,可以修改配置文件/etc/selinux/config,将其中SELINUX设置为disabled,即SELINUX=disabled
