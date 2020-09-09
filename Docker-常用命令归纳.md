@@ -2,6 +2,7 @@
 * yum install docker
 2. **启动**
 * systemctl start docker
+* systemctl restart docker #重启
 3. **查看安装是否成功**
 * docker info #查看Docker的情况
 * docker --version #查看Docker的版本
