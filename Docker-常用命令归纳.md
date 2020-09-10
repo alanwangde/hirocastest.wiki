@@ -21,6 +21,8 @@
 * docker build -t testnginx:0.0.1 .
 7. **运行镜像**
 * docker run -d -p 8080:8080 --name testWeb test/central-server:1.0.1
+8. **管理容器**
+* docker exec -it mycontainer bash
 8. **查看日志**
 * docker logs -f test_nginx001_1
 * docker logs -f -t --since="2020-08-31" --tail=10 test_nginx001_1 #输出stdout日志
