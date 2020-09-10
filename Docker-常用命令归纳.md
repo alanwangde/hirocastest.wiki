@@ -23,20 +23,20 @@
 * docker run -d -p 8080:8080 --name testWeb test/central-server:1.0.1
 8. **管理容器**
 * docker exec -it mycontainer bash
-8. **查看日志**
+9. **查看日志**
 * docker logs -f test_nginx001_1
 * docker logs -f -t --since="2020-08-31" --tail=10 test_nginx001_1 #输出stdout日志
-9. **运维**
+10. **运维**
 * sudo docker save -o central-server.tar test/central-server:1.0.1 #导出镜像
 * docker load -i central-server.tar #导入镜像
 * docker top test_mysqldb_1 #查看容器test_mysqldb_1的进程信息
 * for i in \` docker ps | grep Up | awk '{print $1}' \`; do echo \ && docker top $i; done #查看所有运行容器的进程信息
-10. **CentOS 7 安装Docker Compose**
+11. **CentOS 7 安装Docker Compose**
 * yum install -y epel-release
 * yum install docker-compose
-11. **在后台运行Docker容器组，将容器依次启动**
+12. **在后台运行Docker容器组，将容器依次启动**
 * docker-compose up -d
-12. **Docker容器启动Jenkins**
+13. **Docker容器启动Jenkins**
 * docker run -d -u root \\\
     -p 8080:8080 \\\
     -v /var/run/docker.sock:/var/run/docker.sock \\\
