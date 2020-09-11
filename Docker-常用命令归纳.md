@@ -40,6 +40,8 @@
 * yum install docker-compose
 12. **在后台运行Docker容器组，将容器依次启动**
 * docker-compose up -d
+* docker-compose -p quickstart -f elk.yml up -d
+* docker-compose -p quickstart -f elk.yml dowm
 13. **Docker容器启动Jenkins**
 * docker run -d -u root \\\
     -p 8080:8080 \\\
