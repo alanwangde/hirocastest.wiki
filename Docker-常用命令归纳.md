@@ -34,6 +34,7 @@
 * for i in \` docker ps | grep Up | awk '{print $1}' \`; do echo \ && docker top $i; done #查看所有运行容器的进程信息
 * docker system df #查询镜像、容器和本地卷(Local Volumes)等空间使用大户的空间占用情况
 * docker system df -v #查看空间占用细节
+* docker system prune #自动空间清理
 11. **CentOS 7 安装Docker Compose**
 * yum install -y epel-release
 * yum install docker-compose
