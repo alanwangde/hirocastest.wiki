@@ -9,6 +9,7 @@
 4. **镜像**
 * docker images #列出本机已有的镜像
 * docker rmi ef663d0f1495 #通过IMAGE ID删除镜像
+* docker rmi $(docker images -q) #删除所有镜像
 5. **容器**
 * docker ps #查看所有正在运行容器
 * docker ps -a #查看所有容器
